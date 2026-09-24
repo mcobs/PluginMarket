@@ -1,19 +1,21 @@
 {
   "version": "1.0",
-  "lastUpdate": "2025-01-15T10:00:00Z",
+  "lastUpdate": "2026-09-24T11:10:54Z",
   "plugins": [
-	{
-		"id": "example-hello-plugin",
-		"name": "Hello Plugin",
-		"author": "ObsMCLauncher Team",
-		"description": "示例插件，加载后显示欢迎通知",
-		"version": "1.0.0",
-		"category": "utility",
-		"repository": "https://github.com/x1aoren/ExamplePlugin",
-		"releaseUrl": "https://api.github.com/repos/x1aoren/ExamplePlugin/releases/latest",
-		"assetPattern": "HelloPlugin",
-		"minLauncherVersion": "1.0.0",
-		"tags": ["Windows", "example"]
-	}
+    {
+      "id": "example-hello-plugin",
+      "name": "Hello Plugin",
+      "author": "ObsMCLauncher Team",
+      "description": "示例插件，加载后显示欢迎通知",
+      "version": "1.0.0",
+      "category": "utility",
+      "icon": "https://raw.githubusercontent.com/x1aoren/ExamplePlugin/refs/heads/main/icon.png",
+      "repository": "https://github.com/x1aoren/ExamplePlugin",
+      "releaseUrl": "https://api.github.com/repos/x1aoren/ExamplePlugin/releases/latest",
+      "assetPattern": "HelloPlugin",
+      "minPluginApiVersion": "1.0.0",
+      "maxPluginApiVersion": "",
+      "tags": ["Windows", "example"]
+    }
   ]
 }
